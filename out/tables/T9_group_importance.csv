@@ -1,0 +1,19 @@
+Window,Input block,MSE increase when shuffled (%),Std across shuffles
+"Model trained Jan-2014, used 2014–2017",Output & income,-0.0104043361834371,0.02547692538542
+"Model trained Jan-2014, used 2014–2017",Labour market,-0.2517699882331237,0.0770693375409493
+"Model trained Jan-2014, used 2014–2017",Housing,0.2898986214745092,0.0787487797154334
+"Model trained Jan-2014, used 2014–2017","Consumption, orders & inventories",-0.0719411249203172,0.0628077695156347
+"Model trained Jan-2014, used 2014–2017",Money & credit,-0.0197578146999566,0.0254951313000166
+"Model trained Jan-2014, used 2014–2017",Interest & exchange rates,0.0438903857930172,0.0306762901828118
+"Model trained Jan-2014, used 2014–2017",Prices,-0.0036616121971877,0.1310754170337113
+"Model trained Jan-2014, used 2014–2017",Stock market,0.0110305822781553,0.0183076412731971
+"Model trained Jan-2014, used 2014–2017",Forward rates (yield curve),0.5227883850689397,0.0849484633027004
+"Model trained Jan-2019, used 2019–2023",Output & income,0.1020654975391988,0.0364712872646715
+"Model trained Jan-2019, used 2019–2023",Labour market,4.911601817648214,1.6933150004101034
+"Model trained Jan-2019, used 2019–2023",Housing,6.854378394672582,1.31913059864884
+"Model trained Jan-2019, used 2019–2023","Consumption, orders & inventories",1.2002335592127178,0.4422455496665212
+"Model trained Jan-2019, used 2019–2023",Money & credit,0.0803001013420068,0.0536035595331466
+"Model trained Jan-2019, used 2019–2023",Interest & exchange rates,-5.815302490038982,1.521998010757789
+"Model trained Jan-2019, used 2019–2023",Prices,-0.0410184050470163,0.0969369500301636
+"Model trained Jan-2019, used 2019–2023",Stock market,-0.248449864004947,0.1756150209620766
+"Model trained Jan-2019, used 2019–2023",Forward rates (yield curve),-0.3374233738754861,1.5594281205647775

@@ -1,0 +1,56 @@
+set,model,version,rx2,rx3,rx4,rx5,rx7,rx10,EW,source
+yields,PCR (3 PCs),corrected,-30.7,-22.2,-15.9,-8.1,-5.3,3.4,-7.8,Corrigendum Table R1
+yields,PCR (5 PCs),corrected,-78.3,-59.4,-49.1,-36.9,-30.1,-14.7,-36.0,Corrigendum Table R1
+yields,OLS (all 10 fwd rates),corrected,-92.8,-71.0,-59.5,-49.9,-37.4,-20.8,-45.2,Corrigendum Table R1 (PCA 10 of 10 components)
+yields,PLS (3),corrected,-85.2,-65.0,-54.3,-43.4,-32.2,-15.7,-39.3,Corrigendum Table R1
+yields,PLS (5),corrected,-93.4,-73.9,-64.8,-54.1,-43.5,-30.0,-52.0,Corrigendum Table R1
+yields,Ridge,corrected,-67.0,-49.3,-40.8,-31.4,-24.5,-10.8,-29.5,Corrigendum Table R1
+yields,Lasso,corrected,-22.9,-23.0,-20.0,-19.7,-21.2,-15.6,-19.4,Corrigendum Table R1
+yields,Elastic net,corrected,-22.5,-22.5,-24.2,-18.1,-23.3,-18.1,-21.2,Corrigendum Table R1
+yields,Gradient boosted trees,corrected,-64.9,-73.8,-75.1,-64.4,-62.4,-53.2,-64.2,Corrigendum Table R1
+yields,Random forest,corrected,-18.4,-13.7,-11.7,-7.4,-8.2,-5.0,-9.0,Corrigendum Table R1
+yields,Extremely randomised trees,corrected,-26.6,-22.9,-20.6,-17.2,-18.3,-17.0,-20.0,Corrigendum Table R1
+yields,NN 1 layer (3),corrected,2.6,4.3,4.5,4.4,4.4,3.8,4.4,Corrigendum Table R1
+yields,"NN 2 layers (3,3)",corrected,5.5,6.5,6.8,5.9,6.2,5.1,6.2,Corrigendum Table R1
+yields,"NN 3 layers (3,3,3)",corrected,4.0,4.5,4.3,3.9,3.2,2.3,3.6,Corrigendum Table R1
+yields,NN equal-weight combination,corrected,4.9,5.4,5.5,4.8,4.7,3.9,4.9,Corrigendum Table R1 (EW across all NNs)
+yields,PCR (3 PCs),original,-17.6,-10.2,-5.3,1.0,2.9,10.2,1.0,Published Table 1
+yields,PCR (5 PCs),original,-54.9,-38.8,-30.4,-20.3,-15.3,-3.1,-20.0,Published Table 1
+yields,OLS (all 10 fwd rates),original,-53.0,-36.2,-27.5,-20.3,-12.4,-0.7,-17.7,Published Table 1 (PCA 10 components)
+yields,PLS (3),original,-57.9,-40.7,-31.9,-22.9,-14.6,-1.8,-20.2,Published Table 1
+yields,PLS (5),original,-56.3,-40.5,-33.4,-25.7,-18.6,-9.5,-24.8,Published Table 1
+yields,Ridge,original,-40.1,-25.8,-18.9,-11.4,-6.0,4.6,-9.9,Published Table 1
+yields,Lasso,original,-11.5,-8.1,-2.5,0.2,2.3,9.3,2.3,Published Table 1
+yields,Elastic net,original,-10.7,-8.4,-5.1,0.4,0.3,7.0,0.7,Published Table 1
+yields,Gradient boosted trees,original,4.9,4.9,7.0,10.8,7.1,11.2,8.9,Published Table 1
+yields,Random forest,original,12.2,13.1,15.2,17.4,14.9,16.0,15.9,Published Table 1
+yields,Extremely randomised trees,original,3.9,10.1,14.3,16.9,19.7,24.6,17.9,Published Table 1
+yields,NN 1 layer (3),original,12.7,16.4,19.5,21.6,23.1,26.4,23.0,Published Table 1
+yields,"NN 2 layers (3,3)",original,7.4,10.8,12.9,14.7,16.3,19.3,16.4,Published Table 1
+macro,"PCR (8 PCs, macro+fwd)",corrected,-9.0,-4.7,-3.1,-2.9,-6.0,-10.3,-5.9,Corrigendum Table R2 (PCA as in Ludvigson-Ng)
+macro,PLS (8),corrected,-105.0,-69.0,-55.4,-46.3,-33.3,-20.8,-40.7,Corrigendum Table R2
+macro,Ridge,corrected,-146.9,-111.6,-99.8,-87.7,-73.5,-52.9,-79.5,Corrigendum Table R2 (fwd rates directly)
+macro,Lasso,corrected,-22.2,-15.1,-8.8,-7.3,-1.4,1.5,-3.3,Corrigendum Table R2 (fwd rates directly)
+macro,Elastic net,corrected,-27.8,-15.3,-10.0,-4.9,2.2,5.7,-0.6,Corrigendum Table R2 (fwd rates directly)
+macro,Gradient boosted trees,corrected,-17.4,-14.0,-9.6,-6.3,-7.7,-11.4,-7.9,Corrigendum Table R2
+macro,Random forest,corrected,-4.2,-12.0,-8.9,-7.0,-6.3,-2.3,-5.9,Corrigendum Table R2
+macro,Extremely randomised trees,corrected,-3.2,-1.3,-1.5,-0.7,-3.3,2.0,-0.7,Corrigendum Table R2
+macro,"NN 1 layer (32), fwd direct",corrected,3.4,3.2,8.6,16.7,21.1,28.2,19.6,Corrigendum Table R2
+macro,"NN 2 layers (32,16), fwd direct",corrected,-37.5,-6.2,-5.5,1.5,6.9,14.5,3.6,Corrigendum Table R2
+macro,"NN 3 layers (32,16,8), fwd direct",corrected,-5.7,2.4,5.5,9.0,9.5,13.8,8.8,Corrigendum Table R2
+macro,"NN 1 layer (32), fwd net (3,3)",corrected,0.1,15.0,15.5,16.7,16.0,22.1,18.2,Corrigendum Table R2
+macro,"NN group ensemble, fwd direct",corrected,-9.2,2.4,8.1,12.5,14.1,16.4,12.1,Corrigendum Table R2
+macro,"NN group ensemble, fwd net (3,3)",corrected,3.6,8.9,11.3,10.9,12.9,17.0,13.3,Corrigendum Table R2
+macro,NN equal-weight combination,corrected,7.1,15.1,16.2,18.4,20.1,24.0,20.3,Corrigendum Table R2 (EW across all NNs)
+macro,"PCR (8 PCs, macro+fwd)",original,-3.4,0.2,1.6,1.6,-1.4,-4.7,-1.3,Published Table 2 (PCA as in Ludvigson-Ng)
+macro,PLS (8),original,-40.7,-19.7,-12.0,-8.2,-2.7,3.4,-6.4,Published Table 2
+macro,Ridge,original,-52.2,-28.7,-22.7,-18.3,-13.1,-3.5,-15.4,Published Table 2 (fwd rates directly)
+macro,Lasso,original,11.0,12.0,12.3,16.4,19.9,23.6,20.7,Published Table 2 (fwd rates directly)
+macro,Elastic net,original,10.2,14.2,16.0,13.2,19.9,23.6,21.0,Published Table 2 (fwd rates directly)
+macro,Gradient boosted trees,original,13.1,15.9,18.1,23.8,22.5,25.5,26.2,Published Table 2
+macro,Random forest,original,26.7,21.5,22.0,24.4,20.0,25.0,26.6,Published Table 2
+macro,Extremely randomised trees,original,23.0,23.4,22.3,23.7,29.9,29.6,29.2,Published Table 2
+macro,"NN 1 layer (32), fwd direct",original,6.0,13.6,17.8,22.0,22.5,26.5,22.4,Published Table 2
+macro,"NN 2 layers (32,16), fwd direct",original,16.6,21.5,24.9,28.0,29.4,32.3,29.3,Published Table 2
+macro,"NN 3 layers (32,16,8), fwd direct",original,24.8,26.3,29.7,32.0,31.7,33.7,32.5,Published Table 2
+macro,"NN group ensemble, fwd direct",original,12.6,17.3,21.6,24.2,25.9,29.6,25.9,Published Table 2

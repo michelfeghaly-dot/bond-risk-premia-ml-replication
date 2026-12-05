@@ -1,0 +1,6 @@
+{
+ "n_models_compared": 30,
+ "spearman_rank_corr_EW": 0.8093013106458447,
+ "median_abs_gap_EW_pp": 7.602195471158874,
+ "sign_agreement_EW": 0.9
+}
