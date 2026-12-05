@@ -1,5 +1,7 @@
 # Bond Risk Premia with Machine Learning: leakage-corrected replication and post-publication test
 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/michelfeghaly-dot/bond-risk-premia-ml-replication/blob/main/bond_risk_premia_ml_replication.ipynb)
+
 Capstone project (Type B: replication + new context), AI for Finance, MiF AG-2, IE University.
 
 This project replicates **Bianchi, Büchner & Tamoni (2021), "Bond Risk Premiums with Machine Learning", *Review of
@@ -9,7 +11,7 @@ the forecasts into an investable bond-timing strategy with transaction costs.
 
 ## Run it
 
-**Google Colab (no installation):** open `bond_risk_premia_ml_replication.ipynb` in Colab and choose
+**Google Colab (no installation):** click the *Open in Colab* badge above ([direct link](https://colab.research.google.com/github/michelfeghaly-dot/bond-risk-premia-ml-replication/blob/main/bond_risk_premia_ml_replication.ipynb)) and choose
 *Runtime → Run all*. The first cell clones this repository.
 
 **Locally:**

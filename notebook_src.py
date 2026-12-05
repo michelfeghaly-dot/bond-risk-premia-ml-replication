@@ -17,7 +17,7 @@
 # %%
 import os, sys, subprocess
 RUN_MODE = "cached"          # "cached" | "smoke" | "full"
-REPO = "https://github.com/<your-github-username>/bond-risk-premia-ml-replication.git"
+REPO = "https://github.com/michelfeghaly-dot/bond-risk-premia-ml-replication.git"
 if not os.path.exists("src/bbt_core.py"):                 # running on Colab: fetch the repository
     if not os.path.exists("bond-risk-premia-ml-replication"):
         subprocess.run(["git", "clone", "-q", REPO], check=True)
